@@ -1,0 +1,17 @@
+{
+    "name": "prash/restaurant_booking_project",
+    "autoload": {
+        "psr-4": {
+            "Prash\\RestaurantBookingProject\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Prashant",
+            "email": "prashantkumarbgs22@gmail.com"
+        }
+    ],
+    "require": {
+        "firebase/php-jwt": "^6.11"
+    }
+}
